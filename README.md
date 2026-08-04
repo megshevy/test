@@ -1,2 +1,5 @@
 # test
-teach github to a friend
+teach github
+
+##
+we are learning how github works
